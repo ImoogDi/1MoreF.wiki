@@ -7,14 +7,14 @@ Two audio-outputs are parallel patchable:<br />
  2. OUT: switchable multimode filter (High-, Low- or Band-pass) with 12dB/octave.<br />
 
 Further details are:
-* Audio input attenuator (adjustable from 0 to 2).
-* Modulation CV attenuverter (negative, zero and positive modulation).
-* Resonance CV attenuator.
+
+* Audio input attenuator *(adjustable from 0 to 2)*.
+* Modulation CV attenuverter *(negative, zero and positive modulation)*.
+* Resonance CV attenuator *(adjustable from 0 to 10)*.
+* Tracking attenuator *(adjustable from 0 to 1)* for cutoff-control using that bus CV-voltage.
 * resonace-compensation (to compensate passband level reduction on higher resonance-levels).
-* Tracking attenuator for cutoff-control using that bus CV-voltage (adjustable from 0 to 1) .
+
 
 <hr />
-One 16-pin cable is required to connect to the eurorack-bus.<br />
-Only +12V/-12V and the CV-connections are used.<br /><br />
-
-Further details will follow.
+One 16-pin buscable is required to connect to the eurorack-bus.<br />
+Only the +12V/-12V and CV-connections are used.<br /><br />
